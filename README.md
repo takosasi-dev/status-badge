@@ -1,5 +1,7 @@
 # Status Badge
 
+![Status Badge の見出しの絵: 書類の見出しに留めた、リボンつきの丸い記章](docs/hero.png)
+
 Obsidian で仕様書や説明書を開くと、そのノートの「実装状況」を見出し部の右に印で出すプラグインです。
 状態は [SpecStatus](https://github.com/takosasi-dev/spec-status)(仕様書の実装状況ボード)の JSON と、ノートの frontmatter から**写すだけ**で、自分では決めず、vault のファイルを1つも書き換えません。PC と iPhone・Android で動きます。
 
